@@ -16,3 +16,4 @@
 - `src/` - implementation files + main.cpp
 - `gui/water_sort.html` - browser e visualization
 - `docs/report.md` - algorithm, complexity, test cases
+# water-sort-project
